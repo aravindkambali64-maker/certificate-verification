@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify | GMU</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>.hidden{display:none;}</style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo"><i class="fa-solid fa-graduation-cap"></i> GM University</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="verify.html" class="active">Verify</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin-login.html" class="btn btn-accent"><i class="fa-solid fa-user-shield"></i> Admin</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="card" style="margin-top: 2rem;">
+            <h2 style="color:var(--primary); text-align:center; margin-bottom: 2rem;">Certificate Verification</h2>
+            <form id="verify-form">
+                <div class="form-group">
+                    <label>Enter Certificate ID Number</label>
+                    <div style="display:flex; gap:10px; align-items: stretch;">
+                        <input type="text" id="cert-id" placeholder="e.g. GMU-2026-001" required style="margin: 0; flex: 1;">
+                        <button type="submit" class="btn btn-accent" style="margin: 0; width: auto;"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+                    </div>
+                </div>
+            </form>
+            <div id="result" class="hidden"></div>
+            
+            <div style="text-align: center; margin-top: 2rem; color:var(--text-muted);">
+                <p>Or</p>
+                <button type="button" class="btn" style="margin-top: 10px; background:var(--bg-white); color:var(--primary); border: 2px solid var(--primary);"><i class="fa-solid fa-qrcode"></i> Scan QR Code</button>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <p>&copy; 2026 G M University. Official Verification Portal.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
